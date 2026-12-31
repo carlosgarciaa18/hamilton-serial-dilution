@@ -20,8 +20,8 @@ request. The full brief is in [EXAM.md](EXAM.md).
 | Part | Topic | Status | Score |
 |---|---|---|---|
 | [A](answers/part-a.md) | Plan the volumes | Graded | 18 / 25 |
-| [B](answers/part-b.md) | Design the run | In progress | – / 25 |
-| [C](answers/part-c.md) | Build it in simulation | Not started | – / 30 |
+| [B](answers/part-b.md) | Design the run | Graded | 22 / 25 |
+| [C](answers/part-c.md) | Build it in simulation | In progress | – / 30 |
 | [D](answers/part-d.md) | Troubleshoot it | Not started | – / 20 |
 
 ## Setup

@@ -98,8 +98,25 @@ _My answer:_ The operator must check that:
 
 ## Hints used
 
-0
+0. Early checks pointed out problems for me to fix, as described below.
 
 ## Feedback and score
 
-_Not graded yet._
+**Score: 22 / 25** (graded by Claude)
+
+| Question | Points | Comment |
+|---|---|---|
+| B1 a) | 6 / 6 | Correct after a check. The first draft had no buffer step, sent compound into column 12 and used one set of tips throughout. |
+| B1 b) | 1 / 2 | Right place to mix and the right reason. The volume and number of cycles weren't justified. |
+| B1 c) | 2 / 2 | Correct on both undermixing and overmixing. |
+| B2 a) | 4 / 4 | Clear rule, with carryover as the reason. |
+| B2 b) | 2 / 3 | The plan fits one rack. Claude did the tip count and offered two ways to save a set. |
+| B2 c) | 1 / 2 | Correct, but no reason given. |
+| B3 a) | 3 / 3 | All six items. Claude wrote the descriptions. |
+| B3 b) | 2 / 2 | Good layout and reasons. Revised after Claude pointed out that used tips crossed the clean tips. |
+| B3 c) | 1 / 1 | Four sensible checks, including waste space. |
+
+**Strength:** thinking about contamination, from tip changes to the deck layout.
+
+**To work on:** tracing the whole plan step by step before calling it finished,
+and backing up choices such as mixing volume with a reason.

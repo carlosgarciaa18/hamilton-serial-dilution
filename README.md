@@ -19,8 +19,8 @@ request. The full brief is in [EXAM.md](EXAM.md).
 
 | Part | Topic | Status | Score |
 |---|---|---|---|
-| [A](answers/part-a.md) | Plan the volumes | In progress | – / 25 |
-| [B](answers/part-b.md) | Design the run | Not started | – / 25 |
+| [A](answers/part-a.md) | Plan the volumes | Graded | 18 / 25 |
+| [B](answers/part-b.md) | Design the run | In progress | – / 25 |
 | [C](answers/part-c.md) | Build it in simulation | Not started | – / 30 |
 | [D](answers/part-d.md) | Troubleshoot it | Not started | – / 20 |
 
@@ -36,4 +36,6 @@ uv pip install -r requirements.txt
 ## How I used AI
 
 Claude wrote the exam brief, set up this repo, and coaches and grades my work.
-The answers in `answers/` are my own.
+It also does the arithmetic once I've decided what to calculate. The answers in
+`answers/` are my own unless a note there says otherwise, and each graded sheet
+records the hints I used.

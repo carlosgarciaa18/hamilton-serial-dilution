@@ -51,8 +51,27 @@ I'd worry more about the compound because there's only 5 µL spare.
 
 ## Hints used
 
-0
+2 in total: one free (A1), one charged at 2 points (A2). The answer to A1 b) was
+given, so that question scored 0 and its extra hint wasn't charged.
 
 ## Feedback and score
 
-_Not graded yet._
+**Score: 18 / 25** (graded by Claude)
+
+| Question | Points | Comment |
+|---|---|---|
+| A1 a) | 2 / 2 | Correct. In discussion, pointed out that 100 µL comes from the required final volume, not from the transfer volume. |
+| A1 b) | 0 / 4 | 50 µL is correct, but the answer was given. |
+| A1 c) | 2 / 2 | Correct, with a sensible margin check. |
+| A2 a) | 4 / 4 | Correct after several checks and one hint. |
+| A2 b) | 2 / 2 | Correct first time. |
+| A2 c) | 3 / 3 | Correct method. Claude did the arithmetic. |
+| A3 a) | 3 / 3 | Correct. |
+| A3 b) | 2 / 3 | Right method, but the column count needed correcting. |
+| A3 c) | 2 / 2 | Good choice, supported by the spare volume. |
+| Extra hint | −2 | |
+
+**Strength:** questioning where each number comes from.
+
+**To work on:** turning a ratio such as 1:3 into volumes without help, and
+showing the working so someone else can check it.
